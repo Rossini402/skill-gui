@@ -1,0 +1,9 @@
+# Playwright MCP 调试快照（截图/日志/页面 dump）
+.playwright-mcp/
+
+# 依赖与系统文件
+node_modules/
+.DS_Store
+
+# 日志
+*.log
